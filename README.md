@@ -17,7 +17,7 @@ Maven :
 <dependency>
     <groupId>com.github.l3miage-mallerod</groupId>
     <artifactId>markethub_contract</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
@@ -30,7 +30,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.l3miage-mallerod:markethub_contract:1.0.0")
+    implementation("com.github.l3miage-mallerod:markethub_contract:1.0.1")
 }
 ```
 

@@ -5,7 +5,7 @@
 
     <groupId>fr.uga.miage.m1</groupId>
     <artifactId>markethub_contract</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <packaging>jar</packaging>
     <name>markethub_contract</name>
     <description>DTO et endpoints du contrat commun entre les équipes MarketHub</description>
@@ -37,6 +37,7 @@
                     <languageVersion>${kotlin.language.version}</languageVersion>
                     <apiVersion>${kotlin.language.version}</apiVersion>
                     <jvmTarget>${kotlin.compiler.jvmTarget}</jvmTarget>
+                    <javaParameters>true</javaParameters>
                 </configuration>
                 <executions>
                     <execution>
